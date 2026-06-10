@@ -1,0 +1,19 @@
+[general]
+name=Universal Search Bar
+qgisMinimumVersion=3.16
+description=A compact search bar in your QGIS toolbar — instantly find any menu, tool or processing algorithm by name or synonym.
+version=1.0.0
+author=Shyam Mishra
+email=mxhyam@gmail.com
+
+about=Adds a persistent search bar to the QGIS toolbar. Type anything and instantly see matching tools, it uses smart fuzzy matching and a rich synonym table so you find tools even when you don't know the exact name.
+
+license=GPL version 3
+tracker=
+repository=
+homepage=
+tags=search,tools,universal,toolbar,processing,menu,fuzzy
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
